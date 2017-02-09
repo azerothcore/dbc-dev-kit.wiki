@@ -424,9 +424,6 @@ Where is the required itemlevel stored?
  
 **DO_EMOTE = 54**
 
-where is the information about the target stored?
-
-
 | **Column** | **Field** | **Type** | **Notes**
 | ---| ---| ---| ---
 | 4 | Emote | iRefID |  
