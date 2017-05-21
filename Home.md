@@ -1,1 +1,1 @@
-Moved on: https://wowgame.github.io/wotlk-en/wiki/DBC_File.html
+Moved on: http://www.wowgaming.org/wiki-en/wiki/Wotlk_DBC_File.html
